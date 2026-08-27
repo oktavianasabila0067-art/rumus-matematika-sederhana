@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rumus Luas Bangun Datar</title>
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;font-family:Arial,Helvetica,sans-serif;
+  background:linear-gradient(135deg,#eef7ff,#f8f0ff);
+  color:#24324a;min-height:100vh;
+}
+header{
+  text-align:center;padding:45px 20px 30px;
+  background:linear-gradient(135deg,#6c63ff,#4dabf7);
+  color:white;border-radius:0 0 30px 30px;
+}
+header h1{margin:0 0 10px;font-size:clamp(28px,6vw,46px)}
+header p{margin:0;font-size:17px}
+.container{max-width:1000px;margin:30px auto;padding:0 18px}
+.sparkles{font-size:25px;margin-bottom:8px;letter-spacing:5px}
+.welcome{text-align:center;background:#fff;border-radius:18px;padding:18px;margin-bottom:22px;box-shadow:0 5px 18px rgba(50,60,100,.08);font-size:17px}
+.menu{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+  gap:18px;margin-bottom:25px
+}
+.card{
+  border:0;border-radius:20px;padding:25px 18px;background:white;
+  box-shadow:0 8px 25px rgba(50,60,100,.12);cursor:pointer;
+  transition:.2s;font-size:17px;color:#24324a
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 13px 30px rgba(50,60,100,.18)}
+.shape{font-size:52px;margin-bottom:10px}
+.card strong{display:block;font-size:20px;margin-bottom:6px}
+.material{
+  display:none;background:white;border-radius:24px;padding:28px;
+  box-shadow:0 8px 28px rgba(50,60,100,.13);animation:fade .25s ease
+}
+.material.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.material h2{margin-top:0;color:#5148d9}
+.formula{
+  background:#f0efff;border-left:6px solid #6c63ff;
+  border-radius:14px;padding:18px;text-align:center;
+  font-size:28px;font-weight:bold;margin:20px 0
+}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.box{background:#f7f9fc;border-radius:15px;padding:16px}
+.example{background:#ecfff4;border-radius:15px;padding:18px;margin-top:18px}
+.example b{color:#18864b}
+button{
+  border:0;border-radius:12px;padding:11px 17px;background:#6c63ff;
+  color:white;cursor:pointer;font-weight:bold
+}
+footer{text-align:center;padding:30px;color:#68758b}
+@media(max-width:600px){.info{grid-template-columns:1fr}.material{padding:20px}.formula{font-size:23px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="sparkles">✨ 🐻 🌈 🐰 ✨</div>
+  <h1>📚✨ Rumus Luas Bangun Datar ✨📚</h1>
+  <p>🌷 Belajar matematika dengan seru, santai, dan menyenangkan! 🥰</p>
+</header>
+
+<div class="container">
+  <div class="welcome">🌸 <b>Hai, teman belajar!</b> 🌸<br>Yuk pilih salah satu materi di bawah ini! 👇🥳</div>
+
+  <div class="menu">
+    <button class="card" onclick="showMaterial('persegi')">
+      <div class="shape">▭💖</div>
+      <strong>📐 Luas Persegi Panjang</strong>
+      <span>💫 Klik untuk melihat materi</span>
+    </button>
+    <button class="card" onclick="showMaterial('segitiga')">
+      <div class="shape">🔺🌼</div>
+      <strong>🔺 Luas Segitiga</strong>
+      <span>💫 Klik untuk melihat materi</span>
+    </button>
+    <button class="card" onclick="showMaterial('jajar')">
+      <div class="shape">▱🩷</div>
+      <strong>▱ Luas Jajar Genjang</strong>
+      <span>💫 Klik untuk melihat materi</span>
+    </button>
+  </div>
+
+  <section id="persegi" class="material">
+    <h2>📐💖 Luas Persegi Panjang 💖</h2>
+    <p>Persegi panjang memiliki dua ukuran utama, yaitu <b>panjang</b> dan <b>lebar</b>.</p>
+    <div class="formula">✨ L = p × l ✨</div>
+    <div class="info">
+      <div class="box"><b>L</b> = luas</div>
+      <div class="box"><b>p</b> = panjang</div>
+      <div class="box"><b>l</b> = lebar</div>
+    </div>
+    <div class="example">
+      🐣 <b>Contoh:</b><br>
+      Sebuah persegi panjang memiliki panjang 8 cm dan lebar 5 cm.<br><br>
+      L = 8 × 5 = <b>40 cm²</b>
+    </div>
+  </section>
+
+  <section id="segitiga" class="material">
+    <h2>🔺🌼 Luas Segitiga 🌼</h2>
+    <p>Luas segitiga dihitung menggunakan <b>alas</b> dan <b>tinggi</b>.</p>
+    <div class="formula">✨ L = ½ × a × t ✨</div>
+    <div class="info">
+      <div class="box"><b>L</b> = luas</div>
+      <div class="box"><b>a</b> = alas</div>
+      <div class="box"><b>t</b> = tinggi</div>
+    </div>
+    <div class="example">
+      🐣 <b>Contoh:</b><br>
+      Sebuah segitiga memiliki alas 10 cm dan tinggi 6 cm.<br><br>
+      L = ½ × 10 × 6 = <b>30 cm²</b>
+    </div>
+  </section>
+
+  <section id="jajar" class="material">
+    <h2>▱🩷 Luas Jajar Genjang 🩷</h2>
+    <p>Luas jajar genjang dihitung menggunakan <b>alas</b> dan <b>tinggi</b>.</p>
+    <div class="formula">✨ L = a × t ✨</div>
+    <div class="info">
+      <div class="box"><b>L</b> = luas</div>
+      <div class="box"><b>a</b> = alas</div>
+      <div class="box"><b>t</b> = tinggi</div>
+    </div>
+    <div class="example">
+      🐣 <b>Contoh:</b><br>
+      Sebuah jajar genjang memiliki alas 12 cm dan tinggi 7 cm.<br><br>
+      L = 12 × 7 = <b>84 cm²</b>
+    </div>
+  </section>
+</div>
+
+<footer>🌟💗 Semangat belajar matematika! 💗🌟<br>🧸 Kamu pasti bisa! 🥳✨</footer>
+
+<script>
+function showMaterial(id){
+  document.querySelectorAll('.material').forEach(x=>x.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  document.getElementById(id).scrollIntoView({behavior:'smooth',block:'start'});
+}
+</script>
+</body>
+</html>
